@@ -47,6 +47,29 @@
 * **clean:** keep decorators, the comments and blank lines above, and comments that end a function body when `--comment-out` replaces an unused function or import, so uncommenting the block restores the original code.
 * **clean:** stop leaving a trailing comma when the last name of an import without parentheses is removed or commented out. `from os import getcwd, sep` became invalid Python, and `import os, sys` failed to edit.
 
+## [5.14.0](https://github.com/duriantaco/skylos/compare/v5.13.0...v5.14.0) (2026-12-24)
+
+
+### Features
+
+* **cloud:** attach static PR evaluation receipts on branch and PR uploads ([#1415](https://github.com/duriantaco/skylos/issues/1415)) ([75ecc0c](https://github.com/duriantaco/skylos/commit/75ecc0c51673fb06833665850c0c762287112c70))
+* **done:** inventory Go tests so deleted and skipped Go tests are checked ([#1392](https://github.com/duriantaco/skylos/issues/1392)) ([a4acef5](https://github.com/duriantaco/skylos/commit/a4acef549e3582c74e6c342eb73661c41b94bb07))
+* **done:** map Go and document changes and report Go test coverage ([#1409](https://github.com/duriantaco/skylos/issues/1409)) ([0f60d0e](https://github.com/duriantaco/skylos/commit/0f60d0e23023a4e023f15687aecbd117266d4df5))
+* **done:** notice skipped subtests and missing cases in Go tests ([#1396](https://github.com/duriantaco/skylos/issues/1396)) ([83e6f8c](https://github.com/duriantaco/skylos/commit/83e6f8ca74bfd9ed874ec6c3c88c461318474603))
+* **done:** recognize Go tests deleted together with their code ([#1395](https://github.com/duriantaco/skylos/issues/1395)) ([93290fa](https://github.com/duriantaco/skylos/commit/93290facc8c4855ba1bdf86b96e60b3907efa90a))
+* **terraform:** add AWS IAM, OIDC, EKS, ECS and GitHub Actions rules ([#1384](https://github.com/duriantaco/skylos/issues/1384)) ([5cc9922](https://github.com/duriantaco/skylos/commit/5cc99229e9c9e69146fe23172cd511e68a9aa4f0))
+
+
+### Bug Fixes
+
+* **ci:** simplify PR summaries and show useful test results ([#1394](https://github.com/duriantaco/skylos/issues/1394)) ([0748d24](https://github.com/duriantaco/skylos/commit/0748d247e6a59cd997b982f47a4ac8b67e3e9974))
+* **cleanup:** support Python files with a leading UTF-8 BOM ([#1387](https://github.com/duriantaco/skylos/issues/1387)) ([d2ec0d1](https://github.com/duriantaco/skylos/commit/d2ec0d14c14b0024947cdac3a3aa246291ad6b66))
+* **cli:** explain concise exit 1 when display filters hide findings ([#1385](https://github.com/duriantaco/skylos/issues/1385)) ([1fa38b0](https://github.com/duriantaco/skylos/commit/1fa38b03733509eae1cbc63761455aa0b4ca3a2a))
+* **deadcode:** catch more TS/JS dead code with fewer FPs ([#1389](https://github.com/duriantaco/skylos/issues/1389)) ([ddf1d97](https://github.com/duriantaco/skylos/commit/ddf1d97d78e33dade49e1cbdd37ad440b607d59d))
+* **deadcode:** distinguish Python data keys from calls to module functions ([#1408](https://github.com/duriantaco/skylos/issues/1408)) ([8bf2383](https://github.com/duriantaco/skylos/commit/8bf238344c10e959b5e4441586d9bbeecdda9cf5))
+* **deadcode:** find unused Python imports and follow calls across files ([#1399](https://github.com/duriantaco/skylos/issues/1399)) ([f1badb1](https://github.com/duriantaco/skylos/commit/f1badb15e83db7d385407508f52d2da02e5ae43a))
+* **whitelist:** preserve pyproject.toml line endings ([#1390](https://github.com/duriantaco/skylos/issues/1390)) ([9365211](https://github.com/duriantaco/skylos/commit/9365211b6aadd6c30d69a7ccf91d54bb228c34f8))
+
 ## [5.13.0](https://github.com/duriantaco/skylos/compare/v5.12.2...v5.13.0) (2026-12-18)
 
 
